@@ -1,0 +1,38 @@
+﻿using System;
+using System.Collections.Generic;
+using System.Text;
+
+namespace ADVC02
+{
+    internal class Product
+    {
+        public int Id { get; set; }
+        public string Name { get; set; }
+        public string Category { get; set; } // "Electronics", "Clothing", "Food", "Books"
+        public double Price { get; set; }
+        public int Stock { get; set; }
+
+        public static List<Product> SearchProducts(List<Product> products, Func<Product, bool> filter)
+        {
+            List<Product> result = new();
+
+             foreach(var p in products)
+                { 
+                    if (filter(p))
+                    {
+                       result.Add(p);
+                       
+                    }
+                }
+            return result;
+        }
+
+        //public bool ElectronicCategory(List<Product> products) => Category == "Electronics";
+        //public bool CheaperThan50(List<Product> products) => Price < 50;
+        //public bool InStock(List<Product> products) => Stock > 0;
+        //public bool ClothingUnder1oo(List<Product> products) => Category == "Clothing" && Price <100;
+
+
+
+    }
+}
