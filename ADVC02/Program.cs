@@ -85,6 +85,19 @@ namespace ADVC02
             //// The delegate type used is Func that takes a Product as input and returns a string, it is used because it allows us to define a method that transforms a product into a string ad return its value. 
 
             #endregion
+
+            #region 3.3 : Filter Products
+
+            //Console.WriteLine("--- Low Stock Alert ---");
+            //var LowStockProducts = Product.FilterProducts(catalog, p => p.Stock < 20  );
+            //foreach( var product in LowStockProducts )
+            //{
+            //    Console.WriteLine($"[STOCK ALERT] {product.Name} : only {product.Stock} left!");
+            //}
+
+            //// The delegate used is Predicate that takes Product argument and return bool, so that if the product in stock < 20 it returns true , in this case this product will be added in the new list to and print an alert in main
+
+            #endregion
         }
     }
 }

@@ -16,14 +16,14 @@ namespace ADVC02
         {
             List<Product> result = new();
 
-             foreach(var p in products)
-                { 
-                    if (filter(p))
-                    {
-                       result.Add(p);
-                       
-                    }
+            foreach (var p in products)
+            {
+                if (filter(p))
+                {
+                    result.Add(p);
+
                 }
+            }
             return result;
         }
 
@@ -40,14 +40,29 @@ namespace ADVC02
             }
         }
 
-        
-        public static List<string> TransformProducts(List<Product> products , Func<Product, string> transformer) // Transform Peoduct Method
+
+        public static List<string> TransformProducts(List<Product> products, Func<Product, string> transformer) // Transform Peoduct Method
         {
             List<string> result = new();
-            foreach(var product in products)
+            foreach (var product in products)
             {
                 result.Add(transformer(product));
             }
+            return result;
+        }
+
+        public static List<Product> FilterProducts(List<Product> products, Predicate<Product> filter)
+        {
+            List<Product> result = new();
+
+            foreach (var product in products)
+            {
+                if (filter(product))
+                {
+                    result.Add(product);
+                }
+            }
+
             return result;
         }
     }
