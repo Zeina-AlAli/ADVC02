@@ -54,6 +54,17 @@ namespace ADVC02
 
             #endregion
 
+            #region Task 3.1 : Print Report 
+
+            //Console.WriteLine("--- Short Report ---"); // short report
+            //Product.PrintReport(catalog, p => Console.WriteLine($"{p.Name} - ${p.Price} "));
+
+            //Console.WriteLine("\n--- Detailed Report ---"); // detailed report
+            //Product.PrintReport(catalog, p => Console.WriteLine($"[{p.Category}] {p.Name} | ${p.Price} | Stock: {p.Stock}"));
+
+            //// The Delegate Type used is Action that takes a Product as input (Product), it is used because it allows us to define a method without returning a value, which is suitable for printing reports  
+
+            #endregion
 
         }
     }

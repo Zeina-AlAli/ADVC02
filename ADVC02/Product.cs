@@ -12,7 +12,7 @@ namespace ADVC02
         public double Price { get; set; }
         public int Stock { get; set; }
 
-        public static List<Product> SearchProducts(List<Product> products, Func<Product, bool> filter)
+        public static List<Product> SearchProducts(List<Product> products, Func<Product, bool> filter) // SearchProducts method  
         {
             List<Product> result = new();
 
@@ -32,7 +32,13 @@ namespace ADVC02
         //public bool InStock(List<Product> products) => Stock > 0;
         //public bool ClothingUnder1oo(List<Product> products) => Category == "Clothing" && Price <100;
 
-
+        public static void PrintReport(List<Product> products, Action<Product> action)
+        {
+            foreach (var product in products)
+            {
+                action(product);
+            }
+        }
 
     }
 }
