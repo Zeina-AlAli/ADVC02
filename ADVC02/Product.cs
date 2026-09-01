@@ -32,7 +32,7 @@ namespace ADVC02
         //public bool InStock(List<Product> products) => Stock > 0;
         //public bool ClothingUnder1oo(List<Product> products) => Category == "Clothing" && Price <100;
 
-        public static void PrintReport(List<Product> products, Action<Product> action)
+        public static void PrintReport(List<Product> products, Action<Product> action) // print report method
         {
             foreach (var product in products)
             {
@@ -40,5 +40,15 @@ namespace ADVC02
             }
         }
 
+        
+        public static List<string> TransformProducts(List<Product> products , Func<Product, string> transformer) // Transform Peoduct Method
+        {
+            List<string> result = new();
+            foreach(var product in products)
+            {
+                result.Add(transformer(product));
+            }
+            return result;
+        }
     }
 }

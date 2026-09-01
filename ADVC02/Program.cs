@@ -66,6 +66,25 @@ namespace ADVC02
 
             #endregion
 
+            #region Task 3.2 : Transform Products
+
+            //Console.WriteLine("--- Summary List ---"); 
+            //var TransformedProducts = Product.TransformProducts(catalog, p => $"{p.Name} $({p.Price})");
+            //foreach(string product in TransformedProducts)
+            //{
+            //    Console.WriteLine(product);
+            //}
+
+            //Console.WriteLine("\n--- Price Label ---");
+            //var PriceLabels = Product.TransformProducts(catalog, p => p.Price>100? $"{p.Name} : Expensive " : $"{p.Name} : Affordable");
+            //foreach(var product in PriceLabels)
+            //{
+            //    Console.WriteLine(product);
+            //}
+
+            //// The delegate type used is Func that takes a Product as input and returns a string, it is used because it allows us to define a method that transforms a product into a string ad return its value. 
+
+            #endregion
         }
     }
 }
